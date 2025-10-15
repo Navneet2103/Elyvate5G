@@ -2,20 +2,6 @@
 
 MAVLinkAnywhere is a general-purpose project that enables MAVLink data streaming to both local endpoints and remote locations over the internet. This project provides simplified scripts to install and configure `mavlink-router` on companion computers (Raspberry Pi, Jetson, etc.). `mavlink-router` is a powerful application that routes MAVLink packets between various endpoints, including UART, UDP, and TCP, making it ideal for MAVLink based UAV (PX4, Ardupilot, etc.) and drone communication systems.
 
-[![MAVLinkAnywhere Tutorial](https://img.youtube.com/vi/_QEWpoy6HSo/0.jpg)](https://www.youtube.com/watch?v=_QEWpoy6HSo)
-
-## Video Tutorial and Setup Guide
-Watch our comprehensive setup guide that walks you through the entire process:
-- [Complete Guide to Stream Pixhawk/ArduPilot/PX4 Telemetry Data Anywhere (2024)](https://www.youtube.com/watch?v=_QEWpoy6HSo)
-
-### Video Contents
-- 00:00 - Introduction
-- 02:15 - Setting up the Raspberry Pi
-- 04:30 - Local MAVLINK Streaming
-- 08:30 - Smart WiFi manager setup
-- 11:40 - Internet-based MAVLink Streaming
-- 15:00 - Outro
-
 ### Required Hardware
 - Raspberry Pi (any model)
 - Pixhawk/ArduPilot/PX4 flight controller
